@@ -16,7 +16,7 @@ export const SideNav = (): JSX.Element => {
 
 	return (
 		<nav className="flex min-w-2xs max-w-2xs flex-grow flex-col gap-4 border-r-1 border-secondary bg-secondary/20 p-4 dark:border-secondary-dark dark:bg-secondary-dark/20">
-			<h4>Cloudy</h4>
+			<h4>UNHub OSS</h4>
 
 			<UserDropdown />
 

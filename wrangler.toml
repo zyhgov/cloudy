@@ -1,0 +1,19 @@
+name = "cloudy"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+# 启用 Node.js 兼容模式（必须）
+compatibility_flags = ["nodejs_compat"]
+
+# 绑定 R2
+r2_buckets = [
+  { binding = "R2", bucket_name = "my-cloudy-storage" }
+]
+
+# 绑定 D1
+d1_databases = [
+  { binding = "CLOUDY_D1", database_name = "cloudy-db", database_id = "aa997868-8a56-4b8b-bc9e-a35fa5d5e21b" }
+]
+
+# 环境变量（暂时放这里，后面会移到 Pages 设置中）
+# 注意：生产环境不要在这里写密钥！

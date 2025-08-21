@@ -20,8 +20,8 @@ const TASAOrbiterText = localFont({
 
 export const metadata: Metadata = {
 	title: {
-		default: 'Cloudy',
-		template: '%s | Cloudy',
+		default: 'UNHub OSS',
+		template: '%s | UNHub OSS',
 	},
 	description: 'File explorer for Cloudflare R2 Storage.',
 	icons: {
